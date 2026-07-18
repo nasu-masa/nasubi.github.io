@@ -26,8 +26,12 @@
 
             <div class="card">
                 <p>
-                    仕様書をもとに制作した勤怠管理アプリです。
-                    スタッフの打刻・修正申請と、
+                    従業員ごとの勤怠確認や修正対応にかかる管理者の負担を減らし、
+                    従業員自身も打刻や勤怠修正の申請を簡単に行えるようにする
+                    勤怠管理アプリです。
+                </p>
+                <p>
+                    仕様書を元に制作し、スタッフの打刻・修正申請と
                     管理者による勤怠確認・承認に対応しています。
                 </p>
 
@@ -41,13 +45,30 @@
         </section>
 
         <section>
+            <h2>制作情報</h2>
+
+            <div class="card">
+                <dl class="production-info">
+                    <div>
+                        <dt>制作期間</dt>
+                        <dd>2026年3月 - 4月 （約1ヶ月半）</dd>
+                    </div>
+
+                    <div>
+                        <dt>担当範囲</dt>
+                        <dd>仕様確認、データベース設計、実装、テスト、Docker環境構築</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section>
             <h2>画面</h2>
 
             <div class="screenshots">
                 <div class="screenshot">
                     <a href="images/attendance/attendance.png" target="_blank" rel="noopener noreferrer">
-                        <img src="images/attendance/attendance.png" alt="スタッフ用の勤怠打刻画面" loading="lazy"
-                            decoding="async">
+                        <img src="images/attendance/attendance.png" alt="スタッフ用の勤怠打刻画面" loading="lazy" decoding="async">
                     </a>
                     <p>勤怠打刻</p>
                 </div>
@@ -62,8 +83,7 @@
 
                 <div class="screenshot">
                     <a href="images/attendance/admin-list.png" target="_blank" rel="noopener noreferrer">
-                        <img src="images/attendance/admin-list.png" alt="管理者用の日次勤怠一覧画面" loading="lazy"
-                            decoding="async">
+                        <img src="images/attendance/admin-list.png" alt="管理者用の日次勤怠一覧画面" loading="lazy" decoding="async">
                     </a>
                     <p>管理者・日次勤怠一覧</p>
                 </div>
@@ -108,6 +128,38 @@
                     <li>Presenterで表示用データを整形</li>
                     <li>UIStateで勤務状態とボタン表示を管理</li>
                 </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>開発で苦労した点</h2>
+
+            <div class="card challenge-list">
+                <article>
+                    <h3>勤怠状態によるボタン表示</h3>
+                    <p>
+                        勤務外、出勤中、休憩中、退勤済みの状態によって、表示するボタンと実行可能な操作を正しく切り替える必要がありました。
+                    </p>
+                    <p>
+                        状態判定をUIStateへ分離し、画面側に複雑な条件分岐を書かずに表示を切り替えられる構成にしました。
+                    </p>
+                </article>
+
+                <article>
+                    <h3>責務分離と可読性のバランス</h3>
+
+                    <p>
+                        勤怠処理、修正申請、承認処理、画面表示の判定など、
+                        役割の異なる処理をどこまで分けるべきか判断することに苦労しました。
+                    </p>
+
+                    <p>
+                        細かく分けすぎるとかえって処理の流れを追いにくくなるため、
+                        保守しやすさだけでなく、コードを読んだときの分かりやすさも意識して、
+                        Service、Presenter、UIStateなどへ役割を分けました。
+                    </p>
+
+                </article>
             </div>
         </section>
 

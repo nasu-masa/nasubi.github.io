@@ -25,8 +25,13 @@
             <h2>概要</h2>
             <div class="card">
                 <p>
-                    動物の写真や動画を投稿・整理し、
-                    カテゴリや撮影日から探せるアルバム管理アプリです。
+                    スマートフォンやPCなどに分散しがちな動物の写真や動画を、
+                    一か所で管理し、見返したいデータを探しやすくすることを目的に制作しました。
+                </p>
+
+                <p>
+                    カテゴリや撮影日による絞り込み、お気に入り、マイページを実装し、
+                    投稿した写真や動画を整理して確認できるようにしています。
                 </p>
 
                 <div class="links">
@@ -40,6 +45,24 @@
                         GitHub
                     </a>
                 </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>制作情報</h2>
+
+            <div class="card">
+                <dl class="production-info">
+                    <div>
+                        <dt>制作期間</dt>
+                        <dd>2026年7月（約1週間）</dd>
+                    </div>
+
+                    <div>
+                        <dt>担当範囲</dt>
+                        <dd>設計、フロントエンド、バックエンド、テスト、Docker環境構築、デプロイ</dd>
+                    </div>
+                </dl>
             </div>
         </section>
 
@@ -107,6 +130,38 @@
                     <li>認証・認可によるAPI保護</li>
                     <li>Renderへの本番公開</li>
                 </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>開発で苦労した点</h2>
+
+            <div class="card challenge-list">
+                <article>
+                    <h3>Next.jsとLaravel間のAPI通信</h3>
+                    <p>
+                        Next.jsからLaravel APIを呼び出し、
+                        取得したデータを画面へ表示するまでの流れを理解しながら実装することに苦労しました。
+                    </p>
+
+                    <p>
+                        APIのURL、Laravelのルーティング、Controller、Resource、
+                        Next.js側のAPI呼び出しを一つずつ確認し、一覧画面と詳細画面を連携させました。
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Renderへのデプロイ対応</h3>
+                    <p>
+                        ローカル環境とRenderの本番環境では、データベースやURL、
+                        ファイル保存などの条件が異なるため、そのままでは動作しない部分がありました。
+                    </p>
+
+                    <p>
+                        エラー内容を確認しながら設定を修正し、
+                        公開環境で一覧や詳細画面を表示できるところまで対応しました。
+                    </p>
+                </article>
             </div>
         </section>
 
