@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Flow | M.N Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="detail-header">
+        <p class="project-label">模擬案件</p>
+        <h1>Attendance Flow</h1>
+        <p>スタッフと管理者に対応した勤怠管理アプリ</p>
+    </header>
+
+    <main>
+        <p>
+            <a class="back-link" href="index.html">← 作品一覧へ戻る</a>
+        </p>
+
+        <section>
+            <h2>概要</h2>
+
+            <div class="card">
+                <p>
+                    仕様書をもとに制作した勤怠管理アプリです。
+                    スタッフの打刻・修正申請と、
+                    管理者による勤怠確認・承認に対応しています。
+                </p>
+
+                <div class="links">
+                    <a class="button secondary" href="https://github.com/nasu-masa/attendance-flow" target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>画面</h2>
+
+            <div class="screenshots">
+                <div class="screenshot">
+                    <img src="images/attendance/attendance.png" alt="スタッフ用の勤怠打刻画面">
+                    <p>勤怠打刻</p>
+                </div>
+
+                <div class="screenshot">
+                    <img src="images/attendance/attendance-detail.png" alt="スタッフ用の勤怠詳細画面">
+                    <p>勤怠詳細・修正申請</p>
+                </div>
+
+                <div class="screenshot">
+                    <img src="images/attendance/admin-list.png" alt="管理者用の日次勤怠一覧画面">
+                    <p>管理者・日次勤怠一覧</p>
+                </div>
+
+                <div class="screenshot">
+                    <img src="images/attendance/admin-request.png" alt="管理者用の修正申請承認画面">
+                    <p>修正申請承認</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>主な機能</h2>
+
+            <div class="card two-column">
+                <ul class="feature-list">
+                    <li>ユーザー登録・ログイン</li>
+                    <li>出勤・休憩・退勤の打刻</li>
+                    <li>月別の勤怠一覧</li>
+                    <li>勤怠修正申請</li>
+                </ul>
+
+                <ul class="feature-list">
+                    <li>管理者専用ログイン</li>
+                    <li>全スタッフの勤怠確認</li>
+                    <li>修正申請の承認</li>
+                    <li>CSV出力</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>工夫した点</h2>
+
+            <div class="card">
+                <ul class="feature-list">
+                    <li>スタッフと管理者の認証・権限を分離</li>
+                    <li>勤怠処理をService層へ分離</li>
+                    <li>Presenterで表示用データを整形</li>
+                    <li>UIStateで勤務状態とボタン表示を管理</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>使用技術</h2>
+
+            <div class="card">
+                <ul class="skills">
+                    <li>PHP</li>
+                    <li>Laravel 8</li>
+                    <li>Laravel Fortify</li>
+                    <li>MySQL</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Docker</li>
+                    <li>PHPUnit</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <small>&copy; 2026 nasubi</small>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coachtech フリマ | nasubi Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="detail-header">
+        <p class="project-label">模擬案件</p>
+        <h1>coachtech フリマ</h1>
+        <p>商品の出品・購入ができるフリマアプリ</p>
+    </header>
+
+    <main>
+        <p>
+            <a class="back-link" href="index.html">← 作品一覧へ戻る</a>
+        </p>
+
+        <section>
+            <h2>概要</h2>
+
+            <div class="card">
+                <p>
+                    仕様書をもとに制作したフリマアプリです。
+                    商品の出品、検索、コメント、いいね、
+                    Stripeを利用した購入処理に対応しています。
+                </p>
+
+                <div class="links">
+                    <a class="button secondary" href="https://github.com/nasu-masa/coachtech-freemarket" target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>画面</h2>
+
+            <div class="screenshots">
+                <div class="screenshot">
+                    <img src="images/freemarket/item-list.png" alt="商品一覧画面">
+                    <p>商品一覧</p>
+                </div>
+
+                <div class="screenshot">
+                    <img src="images/freemarket/item-detail.png" alt="商品詳細画面">
+                    <p>商品詳細</p>
+                </div>
+
+                <div class="screenshot">
+                    <img src="images/freemarket/sell.png" alt="商品出品画面">
+                    <p>商品出品</p>
+                </div>
+
+                <div class="screenshot">
+                    <img src="images/freemarket/mypage.png" alt="マイページ画面">
+                    <p>マイページ</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>主な機能</h2>
+
+            <div class="card two-column">
+                <ul class="feature-list">
+                    <li>ユーザー登録・ログイン</li>
+                    <li>商品一覧・商品詳細</li>
+                    <li>商品名検索</li>
+                    <li>商品出品・画像アップロード</li>
+                </ul>
+
+                <ul class="feature-list">
+                    <li>コメント投稿</li>
+                    <li>いいね登録・解除</li>
+                    <li>プロフィール編集</li>
+                    <li>Stripeによる購入処理</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>工夫した点</h2>
+
+            <div class="card">
+                <ul class="feature-list">
+                    <li>検索や一覧処理をService層へ分離</li>
+                    <li>購入処理をトランザクションで管理</li>
+                    <li>Stripe連携を専用Serviceへ分離</li>
+                    <li>商品・カテゴリ・購入情報の関連設計</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>使用技術</h2>
+
+            <div class="card">
+                <ul class="skills">
+                    <li>PHP</li>
+                    <li>Laravel 8</li>
+                    <li>Laravel Fortify</li>
+                    <li>MySQL</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Docker</li>
+                    <li>Stripe</li>
+                    <li>PHPUnit</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <small>&copy; 2026 nasubi</small>
+    </footer>
+</body>
+
+</html>
